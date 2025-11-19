@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://raw.githubusercontent.com/[your-username]/aw-bl-seo/main/sitemap.xml
